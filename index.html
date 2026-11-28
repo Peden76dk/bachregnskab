@@ -1,39 +1,106 @@
 <!DOCTYPE html>
 <html lang="da">
 
-<header>
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bach Regnskab</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet"> <!-- font til about signature -->
     <link rel="stylesheet" href="style.css">
-</header>
+</head>
 
 
 <body>
-
 <section class="hero">
-        <div class="container topbar">
-            <div class="logo">
-                <img src="images/logo.png" alt="Logo">
-            </div> <!--logo-->
-        <div class="contact-info">
-                <span>📞 42 48 90 82</span>
-                <span>✉ <a href="mailto:bachregnskab@outlook.dk">bachregnskab@outlook.dk</a></span>
-                <a href="#kontakt" class="btn">Kontakt mig</a>
-            </div> <!--contact-info-->
-        </div> <!--container topbar-->
+        <!-- <svg class="wave-overlay" viewBox="0 0 100 100" preserveAspectRatio="none"> 
+         <svg class="hero-bg"   viewBox="0 0 100 100" preserveAspectRatio="none">
+        <defs>
+            <path id="wave"
+                d="M100,93
+                    Q75,107 50,93
+                    Q25,79 0,93" />
+            <clipPath id="waveClip" clipPathUnits="objectBoundingBox">
+                <path d="
+                    M0,0
+                    L1,0
+                    L1,0.93
+                    Q0.75,1.07 0.50,0.93
+                    Q0.25,0.79 0.00,0.93
+                    Z"/>
+            </clipPath>
+        </defs>
 
-    <div class="container">
-        <div class="header-content">
+        <use href="#wave"
+            stroke="#d9a12d"
+            stroke-width="0.5"
+            fill="none"/>
+    </svg> -->
+
+    <svg class="hero-bg" viewBox="0 0 1536 1024"> 
+        <defs>
+            <clipPath id="waveClip">
+                <path d="
+                    M0,0
+                    L1536,0
+                    L1536,900
+                    Q1152,1024 768,900
+                    Q384,776 0,900
+                    Z"/>
+            </clipPath>
+            <linearGradient id="fadeLeft">
+                <stop offset="0%"   stop-color="white" stop-opacity="1"/>
+                <stop offset="20%"  stop-color="white" stop-opacity="0.95"/>
+                <stop offset="40%"  stop-color="white" stop-opacity="0.75"/>
+                <stop offset="60%"  stop-color="white" stop-opacity="0.45"/>
+                <stop offset="80%"  stop-color="white" stop-opacity="0.15"/>
+                <stop offset="100%" stop-color="white" stop-opacity="0"/>
+            </linearGradient>
+        </defs>
+        <!-- billede -->
+        <image
+            href="images/bach_coffeedesk.png"
+            width="1536"
+            height="1024"
+            clip-path="url(#waveClip)"
+        />
+        <!-- fade -->
+        <rect
+            width="1536"
+            height="1024"
+            fill="url(#fadeLeft)"
+            clip-path="url(#waveClip)"
+        />
+        <!-- gylden bølge -->
+        <path
+            d="M1536,900 Q1152,1024 768,900 Q384,776 -800,1050"
+            stroke="#d9a12d"
+            stroke-width="4"
+            fill="none"/>
+    </svg>
+        <div class="hero-container">
+          <div class="hero-topbar">
+            <div class="hero-logo">
+                <img src="images/logo.png" alt="Logo">
+            </div> <!--hero-logo-->
+        <div class="hero-contact-info">
+                <span>📞 42 48 90 82</span>
+                <span class="email"> ✉ <a href="mailto:bachregnskab@outlook.dk">bachregnskab@outlook.dk </a> </span>
+                <a href="#kontakt" class="btn">Kontakt mig →</a>
+            </div> <!--hero-contact-info-->
+        </div> <!--hero-topbar-->
+
+
+        <div class="hero-content">
             <h1>Regnskab med ro,<br>overblik og personlig service</h1>
             <p> Jeg hjælper dig med bogføring, moms, regnskab og økonomi – så du kan fokusere på din virksomhed. </p>
             <a href="#kontakt" class="btn">Kontakt mig →</a>
-        </div>
-    </div>
+        </div> <!--hero-content-->
+    </div> <!--hero-container-->
 
-    <svg class="wave-overlay" viewBox="0 0 100 100" preserveAspectRatio="none">
+<!--
+        <svg class="wave-overlay" viewBox="0 0 100 100" preserveAspectRatio="none">
         <defs>
             <path id="wave"
                 d="M100,93
@@ -55,6 +122,7 @@
             stroke-width="0.5"
             fill="none"/>
     </svg>
+-->
 </section> <!-- end class="hero" -->
 
 
@@ -84,10 +152,7 @@
             
                 <div class="about-signature">
                     <!-- Sammen skaber vi overblik (buet) -->
-                    <head>
-                        <link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
-                    </head>
-                        <svg width="1000" height="120" viewBox="0 0 1000 220">
+                        <svg width="100%" height="120" viewBox="0 0 1000 220">
                             <path
                                 id="curve"
                                 d="M 50 80 Q 250 20 850 180"
@@ -120,16 +185,12 @@
             </div> <!-- class="about-text" -->
 
 </div>
-
 </div>
-
-</div>
-
 </section>
 
 <section class="services" id="ydelser">
 
-    <div class="container">
+    <div class="service-container">
         <h2 class="section-title">  Mine ydelser  </h2>
 
         <div class="service-grid">
@@ -183,13 +244,11 @@
 
 <h2>Kontakt mig</h2>
 
-<p> Har du spørgsmål eller ønsker at høre mere?
-<br>Jeg står klar til at hjælpe dig.
-</p>
+<p> Har du spørgsmål eller ønsker at høre mere? <br>  Jeg står klar til at hjælpe dig. </p>
 
 <div class="contact-row">
 <span>📞 42 48 90 82</span>
-<span>✉ <a href="mailto:bachregnskab@outlook.dk">bachregnskab@outlook.dk</a></span>
+<span class="email"> ✉ <a href="mailto:bachregnskab@outlook.dk">bachregnskab@outlook.dk</a> </span>
 <span>📍 Tryvej 28, 9320 Hjallerup</span>
 </div>
 
@@ -202,8 +261,6 @@
 </section>
 
 
-
-<footer>
 
     <footer class="site-footer">
   <!-- Bølget topkant med gylden streg -->
@@ -253,11 +310,7 @@
     <p>&copy; 2026 Bach Regnskab. Alle rettigheder forbeholdes.</p>
   </div>
 </footer>
-
 </div>
-
-</footer>
-
 </body>
 </html>
 
